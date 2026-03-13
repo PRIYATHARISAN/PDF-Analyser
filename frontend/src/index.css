@@ -1,0 +1,67 @@
+/* ===== NEOBRUTALISM GLOBAL STYLES ===== */
+
+:root {
+  /* Neobrutalism palette */
+  --bg: #e8e4de;
+  --white: #ffffff;
+  --black: #1a1a2e;
+  --yellow: #f9d949;
+  --pink: #ff6b9d;
+  --blue: #4ecdc4;
+  --green: #a8e6cf;
+  --purple: #c3aed6;
+  --orange: #ff8c42;
+  --red: #ff6b6b;
+
+  /* Neobrutalism borders & shadows */
+  --border: 3px solid var(--black);
+  --border-thick: 4px solid var(--black);
+  --shadow: 5px 5px 0px var(--black);
+  --shadow-sm: 3px 3px 0px var(--black);
+  --shadow-lg: 8px 8px 0px var(--black);
+
+  /* Typography */
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-mono: 'Space Mono', monospace;
+
+  /* Radius */
+  --radius: 8px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-heading);
+  background-color: var(--bg);
+  color: var(--black);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+::selection {
+  background: var(--yellow);
+  color: var(--black);
+}
+
+/* Scrollbar neobrutalism */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+  border-left: var(--border);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--black);
+  border-radius: 0;
+}
